@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.section{
+    height: 50vh;
+    margin-left: 30px;
+    margin-top: 25px;
+    /* overflow-x: auto; */
+  border-radius: 20px;
+   overflow-y: hidden;
+   scrollbar-width: none;
+    
+}
+.songs{
+    height: 50vh;
+    width: 200px;
+    display: flex;
+    margin-top: 8px;
+    gap:40px;
+  
+}
+.title{
+    /* width:100%; */
+    color: whitesmoke;
+    font-size: 25px;
+    display: flex;
+    margin-top: 25px;
+    position:sticky;
+}
+.popular-artist-title{
+     color: whitesmoke;
+    font-size: 25px;
+    display: flex;
+    padding-top: 20px;
+}
+.show{
+    margin-left: 800px;
+    padding-top: 10px;
+    font-size: 25px;
+}
+.show:hover{
+    text-decoration: underline;
+}
+/* .photo{
+    width: 160px;
+    height: 160px;
+    border-radius: 10px;
+} */
+ .circle-img{
+    /* margin-top: 20px; */
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;  
+ }
+ .normal-img{
+    width: 160px;
+    height: 160px;
+    border-radius: 10px; 
+ }
+.h2{
+    
+    font-size: 18px;
+    color: whitesmoke;
+    padding-top: 10px;
+}
+.para{
+    color: whitesmoke;
+    font-size: 15px;
+    /* padding-bottom: 20px; */
+}
+@media (max-width: 768px) {
+    .songs {
+        width:80%;
+        justify-content: center;
+    }
+
+    .song-card {
+        width: 140px;
+    }
+
+    .circle-img, .normal-img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .title, .popular-artist-title {
+        font-size: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .show {
+        margin-left: 0;
+        font-size: 16px;
+        margin-top: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .song-card {
+        width: 120px;
+    }
+
+    .circle-img, .normal-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .h2 {
+        font-size: 16px;
+    }
+
+    .para {
+        font-size: 13px;
+    }
+
+    .title, .popular-artist-title {
+        font-size: 18px;
+    }
+
+    .show {
+        font-size: 14px;
+    }
+}
